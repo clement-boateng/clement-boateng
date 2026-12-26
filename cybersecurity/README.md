@@ -1,11 +1,5 @@
 [← Back to main profile](https://github.com/clement-boateng)
 
-<!-- BANNER IMAGE -->
-<p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1Hoj2ZblLlGafTYDkOhWfa2__eOd_YWlM" 
-       alt="Clement Boateng - Cybersecurity Banner" 
-       width="100%" />
-</p>
 <!-- BANNER IMAGE 
 <p align="center">
   Security Operations | Penetration Testing | Human-Centred Security

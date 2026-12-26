@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Clement Boateng</h1>
-<p align="center"><strong>IT Support | Cybersecurity</strong></p>
+<p align="center"><a href="https://www.linkedin.com/in/clement-boateng/">LinkedIn</a></p>
 
 ## Explore My Portfolios
 

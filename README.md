@@ -1,3 +1,29 @@
+<h1 align="center">Hi, I'm Clement Boateng</h1>
+<p align="center"><strong>IT Support | Cybersecurity</strong></p>
+
+## Explore My Portfolios
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3><a href="cybersecurity/README.md">Cybersecurity</a></h3>
+      <p>Cybersecurity projects and practical labs.</p>
+      <p><a href="cybersecurity/README.md"><strong>Explore portfolio →</strong></a></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3><a href="it-support/README.md">IT Support</a></h3>
+      <p>IT support projects and system administration.</p>
+      <p><a href="it-support/README.md"><strong>Explore portfolio →</strong></a></p>
+    </td>
+  </tr>
+</table>
+
+## Education
+
+- BSc Information Technology
+
+---
+
 <!-- BANNER IMAGE -->
 <p align="center">
   <img src="https://drive.google.com/uc?export=view&id=1Hoj2ZblLlGafTYDkOhWfa2__eOd_YWlM" 
@@ -36,6 +62,6 @@ Vulnerability Scanning and Assessment    |    Network Scanning and Traffic Analy
 ---
 
 ## Projects List
-- [Information Gathering (Reconnaissance) Tool](https://github.com/clement-boateng/reconnaissance-automation-tool.git)
+- [Information Gathering (Reconnaissance) Tool](https://github.com/clement-boateng/information-gathering-reconnaissance-tool)
 - [Penetration test following the PTES methodology](https://github.com/clement-boateng/penetration-testing-lab)
 - [SSH Brute-Force Attack](https://github.com/clement-boateng/Bruteforce-attack-demonstration)

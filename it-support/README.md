@@ -12,4 +12,4 @@ Active Directory, Windows Server 2025, Windows 11 Pro, PowerShell, DNS and Oracl
 
 | Project | Description | Documentation |
 | --- | --- | --- |
-| Active Directory User and Computer Management | Departmental directory structure, manual and automated account provisioning, Windows domain-join workflow and account lifecycle administration. | [![View project](https://img.shields.io/badge/View-project-0A66C2?style=for-the-badge)](projects/active-directory-user-and-computer-management/README.md) |
+| Active Directory User and Computer Management | Departmental directory structure, manual and automated account provisioning, Windows domain-join workflow and account lifecycle administration. | [![View project](https://img.shields.io/badge/View%20project-0A66C2?style=for-the-badge)](projects/active-directory-user-and-computer-management/README.md) |

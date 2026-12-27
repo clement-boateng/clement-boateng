@@ -46,7 +46,7 @@ Unlike OUs, which organise directory objects, security groups can be used to ass
 
 ![Departmental security groups listed in ADUC](images/organisation-and-onboarding/05-department-security-groups.png)
 
-### 3. Manually Creating User Accounts
+### 3. Creating User Accounts
 
 I manually created the IT Support accounts in their department's Users OU. Each new account was configured with its own logon name and a temporary password, with **User must change password at next logon** enabled.
 
@@ -60,7 +60,7 @@ I then added the users to the IT Support security group. The Members tab confirm
 
 ![Five IT Support accounts in the security group's Members tab](images/organisation-and-onboarding/10-it-support-group-members.png)
 
-### 4. Automating User Provisioning with PowerShell
+### 4. Automating User Creation with PowerShell
 
 After creating the IT Support accounts manually, I used PowerShell to automate provisioning for the other five departments. Creating 45 accounts individually would involve repetitive administrative work and increase the likelihood of inconsistent account details.
 

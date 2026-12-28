@@ -45,7 +45,7 @@ Windows Server supports up to two concurrent Remote Desktop connections for admi
 
 ## 2. Connect from Windows Server to Windows 11
 
-1. On the Windows 11 Pro workstation, I ran `ipconfig` and checked the IPv4 address for its Ethernet adapter. For this direction, the workstation was the Remote Desktop host and needed inbound Remote Desktop enabled under **Settings → System → Remote Desktop**. [Microsoft Remote Desktop setup guide](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remotepc/remote-desktop-allow-access)
+1. On the Windows 11 Pro workstation, I ran `ipconfig` and checked the IPv4 address for its Ethernet adapter. For this direction, the workstation was the Remote Desktop host and needed inbound Remote Desktop enabled under **Settings → System → Remote Desktop**.
 
    ![Windows 11 Ethernet details displayed by ipconfig in PowerShell](images/windows-11-ipconfig.png)
 

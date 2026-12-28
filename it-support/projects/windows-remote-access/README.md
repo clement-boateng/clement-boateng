@@ -70,7 +70,7 @@ Windows Server supports up to two concurrent Remote Desktop connections for admi
 
 ![Active Quick Assist session with Stop control on the helper toolbar and Cancel control on the workstation](images/quick-assist-active-control.png)
 
-Quick Assist shares the user's active desktop. The user can keep watching, cancel control or end the session. That makes it useful for walking someone through an issue while they stay involved. [Microsoft Quick Assist guide](https://support.microsoft.com/en-gb/windows/apps/solve-pc-problems-remotely-using-quick-assist)
+Quick Assist shares the user's active desktop. The user can keep watching, cancel control or end the session. That makes it useful for walking someone through an issue while they stay involved.
 
 ## What I Learnt
 

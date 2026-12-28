@@ -41,7 +41,7 @@ I practised both workflows in a Windows lab. I connected from a Windows 11 works
 
    ![Server Manager dashboard open in the Remote Desktop session from Windows 11](images/server-manager-over-rdp.png)
 
-Windows Server supports up to two concurrent Remote Desktop connections for administration by default. In a shared support team, two authorised administrators can each sign in from their own workstation with their own account. This lab run verified Sarah's connection. [Microsoft guidance on administrative connections](https://learn.microsoft.com/en-us/troubleshoot/windows-server/remote/troubleshoot-remote-desktop-disconnected-errors#remote-connections-for-administration)
+Windows Server supports up to two concurrent Remote Desktop connections for administration by default. In a shared support team, two authorised administrators can each sign in from their own workstation with their own account. This lab run verified Sarah's connection.
 
 ## 2. Connect from Windows Server to Windows 11
 

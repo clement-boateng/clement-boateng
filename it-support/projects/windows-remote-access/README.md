@@ -24,6 +24,8 @@ I practised both workflows in a Windows lab. I connected from a Windows 11 works
 3. From Windows 11, I opened **Remote Desktop Connection**, entered the server's IPv4 address and signed in with Sarah's domain account.
 4. After the server desktop loaded, I opened **Server Manager** inside the remote session. Its dashboard showed AD DS, DHCP and DNS, confirming that I had reached the intended server.
 
+![Server Manager dashboard open in the Remote Desktop session from Windows 11](images/server-manager-over-rdp.png)
+
 Windows Server supports up to two concurrent Remote Desktop connections for administration by default. In a shared support team, two authorised administrators can each sign in from their own workstation with their own account. This lab run verified Sarah's connection. [Microsoft guidance on administrative connections](https://learn.microsoft.com/en-us/troubleshoot/windows-server/remote/troubleshoot-remote-desktop-disconnected-errors#remote-connections-for-administration)
 
 ## 2. Connect from Windows Server to Windows 11
@@ -32,15 +34,18 @@ Windows Server supports up to two concurrent Remote Desktop connections for admi
 2. On Windows Server, I opened **Remote Desktop Connection**, entered the workstation's IPv4 address and signed in with an authorised lab administrator account.
 3. The Windows 11 desktop opened in a Remote Desktop window over Server Manager. This confirmed that the workstation was reachable from the server and accepted the sign-in.
 
+![Windows 11 desktop open in a Remote Desktop window on Windows Server](images/windows-11-over-rdp.png)
+
 ## 3. Assist a Windows 11 user with Quick Assist
 
 1. On the helper PC, I opened **Quick Assist**, selected **Help someone** and signed in with a Microsoft account to generate a temporary security code.
 2. On the Windows 11 workstation, I entered the code under **Get help** and selected **Submit**. The workstation showed a **Connecting** screen while the session was being set up.
 3. The user approved screen sharing. From the helper PC, I requested control, and the user approved that separately. I confirmed that control was active when Quick Assist displayed **Stop control** in the helper toolbar and **Cancel control** on the workstation.
 
-![Quick Assist start screen on the helper PC with the Help someone button](images/quick-assist-start.png)
-
-![Quick Assist connecting on the user's Windows 11 workstation](images/quick-assist-connecting.png)
+| Helper PC | Windows 11 workstation |
+| --- | --- |
+| ![Quick Assist start screen with the Help someone button](images/quick-assist-start.png) | ![Quick Assist Get help screen where the user submits the code](images/quick-assist-enter-code.png) |
+| ![Quick Assist shows the helper where to find the temporary code](images/quick-assist-share-code.png) | ![Quick Assist connecting on the user's workstation](images/quick-assist-connecting.png) |
 
 Quick Assist shares the user's active desktop. The user can keep watching, cancel control or end the session. That makes it useful for walking someone through an issue while they stay involved. [Microsoft Quick Assist guide](https://support.microsoft.com/en-gb/windows/apps/solve-pc-problems-remotely-using-quick-assist)
 

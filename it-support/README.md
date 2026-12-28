@@ -12,4 +12,5 @@ Active Directory, Windows Server 2025, Windows 11 Pro, PowerShell, DNS and Oracl
 
 | Project | Description | Documentation |
 | --- | --- | --- |
+| [Windows Remote Access with Remote Desktop and Quick Assist](projects/windows-remote-access/README.md) | Remote Desktop between Windows Server and Windows 11 in both directions, plus a user-approved Quick Assist session. | [![View project](https://img.shields.io/badge/View%20project-0A66C2?style=for-the-badge)](projects/windows-remote-access/README.md) |
 | Active Directory User and Computer Management | Departmental directory structure, manual and automated account provisioning, Windows domain-join workflow and account lifecycle administration. | [![View project](https://img.shields.io/badge/View%20project-0A66C2?style=for-the-badge)](projects/active-directory-user-and-computer-management/README.md) |

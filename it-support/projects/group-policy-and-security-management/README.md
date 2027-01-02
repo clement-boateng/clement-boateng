@@ -115,23 +115,15 @@ I used Group Policy Software Installation to deploy **Google Chrome**. I assigne
 | Shared folder | `SoftwareDeployment` |
 | Target | Employee computer OUs |
 
-Computer assignment lets eligible workstations install the package at startup without employee action. I used a UNC path and granted Domain Computers read-only access through both share and NTFS permissions so their computer accounts could retrieve the MSI.
+Computer assignment lets eligible workstations install the package at startup without employee action.
 
 ![Group Policy Software Installation showing the Assigned deployment method selected](images/msi-assigned-deployment.png)
 
 ![Software Deployment Policy shown in Group Policy Management](images/software-deployment-policy-link.png)
 
-## Summary of Configured Group Policies
+## Summary
 
-| GPO | Purpose | Target |
-| --- | --- | --- |
-| Default Domain Policy | Password and account lockout settings | Domain |
-| Workstation Security Policy | Automatic screen locking | Employee computers |
-| USB Storage Restriction Policy | Removable storage restrictions | Finance users |
-| Corporate Desktop Wallpaper Policy | Consistent desktop branding | Employee users |
-| Microsoft Defender Antivirus Policy | Endpoint malware protection | Employee computers |
-| Windows Update Policy | Automated updates and restart scheduling | Employee computers |
-| Software Deployment Policy | Centralised Google Chrome installation | Employee computers |
+Group Policy helps IT teams manage settings centrally, apply consistent security controls and reduce the need to configure each computer individually.
 
 ## Skills Demonstrated
 

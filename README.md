@@ -3,7 +3,7 @@
 
 ## Explore My Portfolios
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top" align="center">
       <h3><a href="cybersecurity/README.md">Cybersecurity</a></h3>

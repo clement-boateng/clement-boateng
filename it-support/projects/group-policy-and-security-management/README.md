@@ -67,16 +67,6 @@ User Configuration is intended to make the restriction follow Finance employees 
 
 I configured `Corporate Desktop Wallpaper Policy` to give employees a consistent desktop background that reflects the organisation’s branding.
 
-| Setting | Configuration |
-| --- | --- |
-| Desktop Wallpaper | Enabled |
-| Wallpaper style | Fill |
-| Configuration type | User Configuration |
-| Shared folder | `CorporateAssets` |
-| Target | Employee user OUs |
-
-A UNC network path lets domain-joined computers retrieve the wallpaper when employees sign in. The central share gives administrators one location to update, and read-only permissions protect the file from employee changes or deletion.
-
 ![The wallpaper policy link in the lab OU in Group Policy Management](images/wallpaper-policy-link.png)
 
 ## 6. Microsoft Defender Antivirus Policy
@@ -114,7 +104,7 @@ The daily 03:00 schedule gives workstations a regular opportunity to install upd
 
 ## 8. Software Deployment Policy
 
-I used Group Policy Software Installation to deploy **Google Chrome**. I stored the MSI in the `SoftwareDeployment` share on Windows Server and assigned the package through `Software Deployment Policy`.
+I used Group Policy Software Installation to deploy **Google Chrome**. I assigned the package through `Software Deployment Policy`.
 
 | Setting | Configuration |
 | --- | --- |

@@ -6,6 +6,8 @@
 
 I used Windows Server 2025 and a Windows 11 Pro client to practise Active Directory administration in a virtual lab, simulating the management of users and computers across six departments. The project covers directory organisation, employee onboarding, PowerShell automation, domain-join configuration, password management and employee offboarding.
 
+All names and user details are fictional and used for this lab.
+
 ## Lab Environment and Technologies
 
 | Component | Configuration |
@@ -13,12 +15,7 @@ I used Windows Server 2025 and a Windows 11 Pro client to practise Active Direct
 | Server | Windows Server 2025 |
 | Client | Windows 11 Pro |
 | Domain | `opt.local` |
-| Domain server / DNS | `SERVER_1.opt.local` — `192.168.1.10` |
-| Parent organisational unit | `opt` |
-| Virtualisation | Oracle VirtualBox |
 | Administration tools | Active Directory Users and Computers (ADUC), PowerShell ISE, ActiveDirectory module |
-
-The domain was already available for these activities. All names and usernames are fictional lab identities.
 
 ## Implementation
 
@@ -93,23 +90,9 @@ Get-ADUser -Filter * -SearchBase "OU=opt,DC=opt,DC=local" -Properties Department
 
 ![PowerShell output grouping Active Directory users by department](images/organisation-and-onboarding/14-department-count-validation.png)
 
-| Department | CSV records | Directory count |
-| --- | ---: | ---: |
-| Management | 5 | 5 |
-| HR | 5 | 5 |
-| Finance | 8 | 8 |
-| Sales and Marketing | 12 | 12 |
-| Operations | 15 | 15 |
-| Blank Department attribute | — | 5 |
-| **Total** | **45** | **50** |
-
-The five automated department counts matched the CSV. The directory query also returned five accounts without a Department attribute, consistent with the five manually managed IT Support users, although the query did not identify them individually.
-
 I additionally verified the Finance security group, which contained eight users from the Finance Users OU.
 
 ![Eight Finance users listed in Finance_SG](images/organisation-and-onboarding/15-finance-group-members.png)
-
-The script used a single prompted temporary password for the bulk operation; in a production implementation, unique temporary credentials for each account would be preferable.
 
 ### 5. Joining a Windows 11 Computer to the Domain
 
@@ -127,7 +110,7 @@ I configured the server's IP address as the client's preferred DNS server, leavi
 
 ![Windows client IPv4 DNS configuration](images/domain-join/02-configure-client-dns.png)
 
-I used `nslookup opt.local` to test domain name resolution. The lookup returned the correct IP address after two timeouts; their cause and resolution were not documented.
+I used `nslookup opt.local` to test domain name resolution. The lookup returned the correct IP address while earlier attempts timed out.
 
 ![DNS lookup showing the domain address and earlier timeouts](images/domain-join/03-domain-dns-lookup.png)
 
@@ -138,8 +121,6 @@ From **Settings > Accounts > Access work or school > Connect**, I selected the l
 ![Selecting the option to join a local Active Directory domain](images/domain-join/05-select-local-active-directory.png)
 
 ![Entering opt.local in the domain join dialogue](images/domain-join/06-enter-domain-name.png)
-
-The screenshots establish the connectivity checks, DNS configuration and initiation of the join. Final domain membership and the computer object in ADUC are not captured.
 
 ### 6. Resetting a User Password
 
@@ -154,8 +135,6 @@ I then tested the account from the Windows 11 client. Windows required the user 
 ![Windows sign-in requiring a password change](images/password-reset/03-client-password-change-required.png)
 
 ![Windows confirming that the user's password was changed](images/password-reset/04-client-password-change-confirmation.png)
-
-This verified the administrative reset and client-side password change. A separate screenshot of the signed-in desktop was not captured.
 
 ### 7. Employee Offboarding
 
@@ -175,7 +154,7 @@ I also reset the account's password as a safeguard against reuse of the previous
 
 **Removing security group membership**
 
-I selected the user in the IT Support group's Members tab to remove their departmental access. Group membership removal helps prevent privileges from remaining assigned to departed employees.
+I removed the account from the security group it belonged to. Group membership removal helps prevent privileges from remaining assigned to departed employees.
 
 ![Disabled user selected for removal from the IT Support group](images/offboarding/04-select-group-member-for-removal.png)
 

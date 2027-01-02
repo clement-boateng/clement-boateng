@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-Optimist Technology needs consistent security settings across its employee workstations and the ability to apply tighter restrictions where departments handle sensitive data. In this Active Directory lab, I used Group Policy to manage domain account security, harden workstations, apply departmental restrictions, standardise the desktop and deploy Google Chrome.
+Optimist Technology needs consistent security settings across its employee workstations and the ability to apply tighter restrictions where departments handle sensitive data. In this Active Directory lab, I used Group Policy to manage domain account security, harden workstations, apply departmental restrictions, standardise the desktop and deploy software to domain-joined employee computers.
 
 ## 1. Domain Password Policy
 
@@ -12,11 +12,11 @@ I configured password requirements in the **Default Domain Policy** so they woul
 
 | Policy | Configuration | Rationale |
 | --- | --- | --- |
-| Minimum password length | 14 characters | Requires longer passwords and raises the cost of guessing them. |
+| Minimum password length | 14 characters | Makes passwords harder to guess through brute-force attacks by increasing the number of possible combinations. |
 | Password must meet complexity requirements | Enabled | Requires passwords to meet Windows complexity rules. |
 | Enforce password history | 24 passwords | Prevents reuse of the previous 24 passwords. |
 | Minimum password age | 1 day | Prevents users from quickly cycling through passwords to get around the history requirement. |
-| Maximum password age | 0 days | Removes scheduled password expiry for the lab. |
+| Maximum password age | 0 days | Removes scheduled password expiry. |
 | Store passwords using reversible encryption | Disabled | Avoids storing passwords in a reversible form. |
 
 ![Default Domain Policy showing password length, complexity, history, age and reversible encryption settings](images/domain-password-policy.png)

@@ -73,4 +73,4 @@ Quick Assist shares the user's active desktop. The user can keep watching, cance
 ## What I Learnt
 
 - **Remote Desktop:** Useful for managing a server or workstation remotely.
-- **Quick Assist:** Useful for helping a user troubleshoot their workstation while they watch and approve access.
+- **Quick Assist:** Useful for remotely assisting users with computer issues, especially when they need to be involved in the process.

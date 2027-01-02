@@ -6,7 +6,7 @@
 
 I used Windows Server 2025 and a Windows 11 Pro client to practise Active Directory administration in a virtual lab, simulating the management of users and computers across six departments. The project covers directory organisation, employee onboarding, PowerShell automation, domain-join configuration, password management and employee offboarding.
 
-All names and user details are fictional and used for this lab.
+All names and user details used in this project are fictional.
 
 ## Lab Environment and Technologies
 

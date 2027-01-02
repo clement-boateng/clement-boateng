@@ -6,7 +6,7 @@
 
 Remote access helps IT support staff manage shared servers from their own workstations and assist users without going to their desks.
 
-I practised both workflows in a Windows lab. I connected from a Windows 11 workstation to Windows Server, reversed the connection to reach the workstation from the server, and used Quick Assist to share and control the Windows 11 screen with the user's approval.
+I connected from a Windows 11 workstation to Windows Server, reversed the connection to reach the workstation from the server, and used Quick Assist to share and control the Windows 11 workstation with their approval.
 
 ## Lab Environment and Tools
 
@@ -14,7 +14,7 @@ I practised both workflows in a Windows lab. I connected from a Windows 11 works
 | --- | --- |
 | Server | Windows Server 2025 with Active Directory Domain Services |
 | Workstation | Windows 11 Pro |
-| Remote administration | Remote Desktop Connection (`mstsc`), Server Manager, Active Directory Users and Computers and `ipconfig` |
+| Remote administration | Remote Desktop Connection (`mstsc`) |
 | User support | Microsoft Quick Assist on the helper PC and the Windows 11 workstation |
 
 ## 1. Connect from Windows 11 to Windows Server
@@ -23,7 +23,7 @@ I practised both workflows in a Windows lab. I connected from a Windows 11 works
 
    ![Remote Desktop marked Enabled in Server Manager under Local Server](images/server-remote-desktop-settings.png)
 
-2. In Active Directory Users and Computers, I opened the **Member Of** tab and checked that Sarah's fictional lab account belonged to both **IT Support** and **Domain Admins**.
+2. In Active Directory Users and Computers, I opened the **Member Of** tab and checked that Sarah (fictional lab account) belonged to both **IT Support** and **Domain Admins**.
 
    ![Active Directory group memberships for Sarah's fictional IT Support lab account](images/lab-account-group-membership.png)
 
@@ -41,15 +41,13 @@ I practised both workflows in a Windows lab. I connected from a Windows 11 works
 
    ![Server Manager dashboard open in the Remote Desktop session from Windows 11](images/server-manager-over-rdp.png)
 
-Windows Server supports up to two concurrent Remote Desktop connections for administration by default. In a shared support team, two authorised administrators can each sign in from their own workstation with their own account. This lab run verified Sarah's connection.
-
 ## 2. Connect from Windows Server to Windows 11
 
 1. On the Windows 11 Pro workstation, I ran `ipconfig` and checked the IPv4 address for its Ethernet adapter. For this direction, the workstation was the Remote Desktop host and needed inbound Remote Desktop enabled under **Settings → System → Remote Desktop**.
 
    ![Windows 11 Ethernet details displayed by ipconfig in PowerShell](images/windows-11-ipconfig.png)
 
-2. On Windows Server, I opened **Remote Desktop Connection**, entered the workstation's IPv4 address and signed in with an authorised lab administrator account.
+2. On Windows Server, I opened **Remote Desktop Connection**, entered the workstation's IPv4 address and signed in with an administrator account.
 
    ![Remote Desktop Connection on Windows Server targeting the Windows 11 workstation](images/server-rdp-connection-setup.png)
 

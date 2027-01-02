@@ -5,12 +5,12 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top" align="center">
+    <td width="500" valign="top" align="center">
       <h3><a href="cybersecurity/README.md">Cybersecurity</a></h3>
       <p>Cybersecurity projects and practical labs.</p>
       <p><a href="cybersecurity/README.md"><strong>Explore portfolio →</strong></a></p>
     </td>
-    <td width="50%" valign="top" align="center">
+    <td width="500" valign="top" align="center">
       <h3><a href="it-support/README.md">IT Support</a></h3>
       <p>IT support projects and system administration.</p>
       <p><a href="it-support/README.md"><strong>Explore portfolio →</strong></a></p>

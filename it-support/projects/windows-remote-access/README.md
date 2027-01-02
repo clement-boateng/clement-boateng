@@ -72,6 +72,5 @@ Quick Assist shares the user's active desktop. The user can keep watching, cance
 
 ## What I Learnt
 
-- **Remote Desktop** depends on the destination being reachable, accepting Remote Desktop connections and allowing the account to sign in. Reversing the connection changed which machine had to meet those requirements.
-- **Quick Assist** is suited to live support when a user can approve access to the session they are already using. Screen sharing gives the technician a chance to diagnose the issue before asking for control.
-- I used an elevated domain account for the server sign-in in this lab. For day-to-day support, I would use a named account with only the permissions required for the task.
+- **Remote Desktop:** Useful for managing a server or workstation remotely.
+- **Quick Assist:** Useful for helping a user troubleshoot their workstation while they watch and approve access.

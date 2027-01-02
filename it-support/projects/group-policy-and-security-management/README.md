@@ -65,7 +65,7 @@ User Configuration is intended to make the restriction follow Finance employees 
 
 ## 5. Corporate Desktop Wallpaper Policy
 
-I configured `Corporate Desktop Wallpaper Policy` to give employees a consistent desktop background. I stored the wallpaper on Windows Server in the `CorporateAssets` share and gave Domain Users read-only access through both share and NTFS permissions.
+I configured `Corporate Desktop Wallpaper Policy` to give employees a consistent desktop background that reflects the organisation’s branding.
 
 | Setting | Configuration |
 | --- | --- |

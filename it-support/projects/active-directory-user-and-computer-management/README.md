@@ -158,18 +158,6 @@ I removed the account from the security group it belonged to. Group membership r
 
 ![Disabled user selected for removal from the IT Support group](images/offboarding/04-select-group-member-for-removal.png)
 
-The account disablement and password reset were confirmed. Group removal was recorded in my lab notes; the screenshot shows the user selected before removal rather than the final membership list.
-
-## Results and Validation
-
-- Established six departmental OUs and six security groups.
-- Five manually managed IT Support accounts were visible in their security group.
-- The 45 automated employee records matched departmental user counts in Active Directory; the Finance group's eight members were also verified.
-- Confirmed client-to-server reachability, domain DNS configuration, a successful password reset and enforced client-side password change.
-- Confirmed account disabling and offboarding password reset.
-
-The remaining validation evidence is a post-join domain membership check, final offboarding group membership, resolution of DNS timeouts and full desktop sign-in after a password change. Group Policy deployment, delegated administration and resource permission testing were outside this project's scope.
-
 ## Supporting Files
 
 - [PowerShell provisioning script](scripts/Create-Employees.ps1)
